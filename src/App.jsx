@@ -110,7 +110,7 @@ export default function App() {
                 </div>
                 <figcaption>JapLearn App</figcaption>
               </figure>
-              <span className="collage-chip chip-a">✦ Full-Stack</span>
+              <span className="collage-chip chip-a">✦ Software Dev</span>
               <span className="collage-chip chip-b">🎨 UI/UX</span>
               <span className="collage-chip chip-c">☁ AWS Certified</span>
             </a>

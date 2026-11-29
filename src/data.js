@@ -2,9 +2,9 @@
 export const profile = {
   name: 'Rey Christian E. Bacolod',
   short: 'Rey Bacolod',
-  title: 'Full-Stack Developer & UI/UX Designer',
+  title: 'Software Developer & UI/UX Designer',
   tagline:
-    'I build thoughtful digital work, from full-stack and mobile apps to interactive stories and clean interface design.',
+    'I build thoughtful digital work, from web and mobile apps to interactive stories and clean interface design.',
   location: 'Philippines',
   email: 'bacolodreychristian0@gmail.com',
   github: 'https://github.com/rychfghg',
@@ -112,6 +112,11 @@ export const stack = [
     group: 'AI Tools',
     icon: '✦',
     items: ['Claude', 'OpenAI Codex', 'ChatGPT', 'Gemini', 'DeepSeek'],
+  },
+  {
+    group: 'QA, Localization & Writing',
+    icon: '✓',
+    items: ['Subtitle Edit', 'Subtitle QA', 'Dubbing QA', 'AI Image Review', 'Machine Translation Post-Editing (MTPE)', 'Localization', 'Proofreading', 'Writing'],
   },
   {
     group: 'Design',
