@@ -49,7 +49,35 @@ select,.btn{padding:10px 16px;border-radius:12px;border:1px solid var(--line);ba
 .opt.ok{background:var(--ok);border-color:var(--ok);color:#fff}.opt.bad{background:var(--bad);border-color:var(--bad);color:#fff}
 .score{font-size:2rem;font-weight:800;margin:0 0 10px}
 .mute{color:var(--mute);font-size:.88rem}
-</style></head><body>
+
+.card>h2{display:flex;align-items:center;gap:12px}
+.card>h2::before{content:attr(data-n);display:grid;place-items:center;min-width:44px;height:44px;border-radius:14px;background:linear-gradient(135deg,var(--acc),#f08a5d);color:#fff;font-size:1rem}
+.lead{color:var(--mute);margin:-4px 0 18px}
+details.sec{border:1px solid var(--line);border-radius:16px;margin:10px 0;background:var(--card);overflow:hidden;transition:.2s}
+details.sec[open]{box-shadow:var(--shadow);border-color:color-mix(in srgb,var(--acc) 30%,var(--line))}
+details.sec>summary{list-style:none;cursor:pointer;padding:14px 18px;font-weight:700;display:flex;align-items:center;gap:10px}
+details.sec>summary::-webkit-details-marker{display:none}
+details.sec>summary::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--acc)}
+details.sec>summary::after{content:"+";margin-left:auto;font-size:1.3rem;color:var(--mute);transition:.2s}
+details.sec[open]>summary::after{transform:rotate(45deg)}
+details.sec>summary:hover{background:var(--bg)}
+.secbody{padding:0 18px 16px}
+.secbody h3{display:none}
+.exgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:8px;margin:8px 0}
+.exgrid .ex{margin:0}
+.exgrid.more .ex:nth-child(n+5){display:none}
+.morebtn{border:0;background:none;color:var(--acc2);font:600 .85rem "Plus Jakarta Sans",sans-serif;cursor:pointer;padding:4px 0}
+.chips{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;margin:8px 0}
+.chip{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:8px 12px;font-size:.9rem;transition:.15s}
+.chip:hover{border-color:var(--acc2);transform:translateY(-1px)}
+.chip b{display:block;font-weight:700}.chip span{color:var(--mute);font-size:.8rem}
+.vsearch{width:100%;padding:10px 14px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:500 .9rem "Plus Jakarta Sans",sans-serif;margin:4px 0}
+.tw{max-height:340px;overflow:auto}
+.secbar{display:flex;gap:8px;justify-content:flex-end;margin-bottom:6px}
+.secbar button{border:1px solid var(--line);background:var(--card);color:var(--mute);border-radius:999px;padding:5px 12px;font:600 .78rem "Plus Jakarta Sans",sans-serif;cursor:pointer}
+.fb{margin-top:14px;padding:14px 18px;border-radius:14px;font-size:.98rem;animation:fade .25s}.fbok{background:color-mix(in srgb,var(--ok) 15%,transparent);color:var(--ok)}.fbbad{background:color-mix(in srgb,var(--bad) 13%,transparent);color:var(--bad)}.fb b{font-weight:700}
+</style>
+</head><body>
 <header><h1>日本語 Reviewer · Lessons 7–12</h1><p>Ko-So-A-Do · Age, Time &amp; Calendar · Self-Introduction · Verbs · Transitive Verbs · Time Expressions</p></header>
 <nav id="nav"></nav>
 <main>
@@ -129,7 +157,7 @@ select,.btn{padding:10px 16px;border-radius:12px;border:1px solid var(--line);ba
 
 <!-- L9 -->
 <section id="l9"><div class="card"><h2>Lesson 9 — Self-Introduction (Jiko shoukai)</h2>
-<p class="mute">Note: the Lesson 9 PDF is image-only, so this section uses the standard self-introduction pattern. Check it against your slides.</p>
+<h3>Introduction steps</h3><p class="mute">Note: the Lesson 9 PDF is image-only, so this section uses the standard self-introduction pattern. Check it against your slides.</p>
 <div class="tw"><table>
 <tr><th>Step</th><th>Japanese</th><th>Meaning</th></tr>
 <tr><td>Greeting</td><td>Hajimemashite.</td><td>How do you do? (first meeting)</td></tr>
@@ -152,7 +180,7 @@ select,.btn{padding:10px 16px;border-radius:12px;border:1px solid var(--line);ba
 <!-- L10 -->
 <section id="l10"><div class="card"><h2>Lesson 10 — Introduction to Verbs</h2>
 <p>Polite (masu) form. <b>~masu</b> = present/future affirmative, <b>~masen</b> = negative, <b>~mashita</b> = past, <b>~masen deshita</b> = past negative.</p>
-<div class="pat">~masu → ~masen → ~mashita → ~masen deshita</div>
+<h3>Verb forms</h3><div class="pat">~masu → ~masen → ~mashita → ~masen deshita</div>
 <h3>Group 1 (u-verbs)</h3><div class="tw"><table id="g1"></table></div>
 <h3>Group 2 (ru-verbs)</h3><div class="tw"><table id="g2"></table></div>
 <h3>Group 3 (irregular: suru / kuru)</h3><div class="tw"><table id="g3"></table></div>
@@ -161,7 +189,7 @@ select,.btn{padding:10px 16px;border-radius:12px;border:1px solid var(--line);ba
 <!-- L11 -->
 <section id="l11"><div class="card"><h2>Lesson 11 — Transitive Verbs (particle o を)</h2>
 <p>A transitive verb acts on an object. The object is marked with <b>o</b>.</p>
-<div class="pat">[Subject] wa [object] o [verb]masu.<br>[Subject] wa nani o [verb]masu ka. → asking "what"</div>
+<h3>Pattern &amp; verbs</h3><div class="pat">[Subject] wa [object] o [verb]masu.<br>[Subject] wa nani o [verb]masu ka. → asking "what"</div>
 <div class="tw"><table id="tv"></table></div>
 <h3>Sentences</h3>
 <div class="ex"><b>Akira san wa wain o nomimasu.</b><i>Mr. Akira drinks wine.</i></div>
@@ -183,7 +211,7 @@ select,.btn{padding:10px 16px;border-radius:12px;border:1px solid var(--line);ba
 
 <!-- L12 -->
 <section id="l12"><div class="card"><h2>Lesson 12 — Time Expressions</h2>
-<div class="pat">[Subject] wa [relative time] [specific time] <b>ni</b> [object] o [verb].</div>
+<h3>Pattern</h3><div class="pat">[Subject] wa [relative time] [specific time] <b>ni</b> [object] o [verb].</div>
 <div class="tip"><b>ni</b> is used with <b>specific</b> times (clock time, dates, days of the week). It is <b>NOT</b> used with relative words like kinou, ashita, mainichi, kesa.</div>
 <h3>Relative time words (no ni)</h3><div class="tw"><table id="rel"></table></div>
 <h3>Sentences</h3>
@@ -312,5 +340,37 @@ let Q=[],qi=0,sc=0,wrong=[];
 $("qzGo").onclick=()=>{Q=buildQ($("qzSet").value).slice(0,+$("qzN").value);qi=0;sc=0;wrong=[];drawQ()};
 function drawQ(){if(qi>=Q.length){$("qzBox").innerHTML=`<p class="score">Score: ${sc} / ${Q.length} (${Math.round(sc/Q.length*100)}%)</p>`+(wrong.length?`<h3>Review these</h3>`+wrong.map(w=>`<div class="ex"><b>${w.q}</b><i>Answer: ${esc(w.a)}</i></div>`).join(""):"<p>Perfect! 🎉</p>")+`<button class="btn p" onclick="document.getElementById('qzGo').click()">Try again</button>`;return}
 const c=Q[qi],ch=shuf([c.a,...c.o]);$("qzBox").innerHTML=`<p class="mute">Question ${qi+1} of ${Q.length} · ${L[c.l]} · Score ${sc}</p><p style="font-size:1.1rem">${c.q}</p>`+ch.map(x=>`<button class="opt">${esc(x)}</button>`).join("");
-$("qzBox").querySelectorAll(".opt").forEach(b=>b.onclick=()=>{const ok=b.textContent==c.a;if(ok)sc++;else wrong.push(c);$("qzBox").querySelectorAll(".opt").forEach(x=>{x.disabled=true;if(x.textContent==c.a)x.classList.add("ok")});if(!ok)b.classList.add("bad");setTimeout(()=>{qi++;drawQ()},ok?600:1500)})}
-</script></body></html>
+$("qzBox").querySelectorAll(".opt").forEach(b=>b.onclick=()=>{const ok=b.textContent==c.a;if(ok)sc++;else wrong.push(c);$("qzBox").querySelectorAll(".opt").forEach(x=>{x.disabled=true;if(x.textContent==c.a)x.classList.add("ok")});if(!ok)b.classList.add("bad");const fb=document.createElement("div");fb.className="fb "+(ok?"fbok":"fbbad");fb.innerHTML=(ok?"✅ <b>Correct!</b> Great job.":"❌ <b>Wrong.</b> You chose “"+esc(b.textContent)+"”. The correct answer is: <b>"+esc(c.a)+"</b>")+"<br><button class=\"btn p\" style=\"margin-top:10px\">"+(qi+1<Q.length?"Next question →":"See results")+"</button>";document.getElementById("qzBox").appendChild(fb);fb.querySelector("button").onclick=()=>{qi++;drawQ()};fb.querySelector("button").focus()})}
+</script>
+<script>
+(function(){
+const lessons=["l7","l8","l9","l10","l11","l12"];
+lessons.forEach((id,li)=>{
+ const card=document.querySelector("#"+id+" .card");if(!card)return;
+ const h2=card.querySelector("h2");h2.dataset.n=7+li;h2.textContent=h2.textContent.replace(/^Lesson \d+ — /,"");
+ // vocab table -> chips
+ const vt=card.querySelector("#v7");
+ if(vt){const rows=[...vt.querySelectorAll("tr")].slice(1).map(r=>[...r.children].map(c=>c.textContent));
+  const wrap=document.createElement("div");wrap.innerHTML='<input class="vsearch" placeholder="Search vocabulary…"><div class="chips">'+rows.map(r=>`<div class="chip"><b>${r[0]}</b><span>${r[1]}</span></div>`).join("")+"</div>";
+  vt.parentElement.replaceWith(wrap);
+  wrap.querySelector("input").oninput=e=>{const q=e.target.value.toLowerCase();wrap.querySelectorAll(".chip").forEach(c=>c.style.display=c.textContent.toLowerCase().includes(q)?"":"none")}}
+ // group into collapsible sections
+ const kids=[...card.children];let intro=[],secs=[],cur=null;
+ kids.forEach(el=>{if(el===h2)return;if(el.tagName==="H3"){cur={t:el.textContent,els:[]};secs.push(cur)}else if(cur)cur.els.push(el);else intro.push(el)});
+ if(!secs.length)return;
+ const bar=document.createElement("div");bar.className="secbar";bar.innerHTML='<button data-a="1">Expand all</button><button data-a="0">Collapse all</button>';
+ bar.onclick=e=>{if(e.target.dataset.a)card.querySelectorAll("details.sec").forEach(d=>d.open=e.target.dataset.a=="1")};
+ intro.forEach(e=>e.classList.add("lead-x"));h2.after(bar);
+ secs.forEach((s,i)=>{const d=document.createElement("details");d.className="sec";if(i===0)d.open=true;
+  d.innerHTML=`<summary>${s.t}</summary><div class="secbody"></div>`;const b=d.lastChild;
+  s.els.forEach(e=>b.appendChild(e));card.appendChild(d);
+  // group consecutive .ex into grid
+  let g=null;[...b.children].forEach(e=>{if(e.classList.contains("ex")){if(!g){g=document.createElement("div");g.className="exgrid";e.before(g)}g.appendChild(e)}else g=null});
+  b.querySelectorAll(".exgrid").forEach(g=>{if(g.children.length>4){g.classList.add("more");const m=document.createElement("button");m.className="morebtn";m.textContent=`Show all ${g.children.length} examples ↓`;m.onclick=()=>{const c=g.classList.toggle("more");m.textContent=c?`Show all ${g.children.length} examples ↓`:"Show less ↑"};g.after(m)}})});
+ // intro first (before bar)
+ intro.forEach(e=>bar.before(e));
+});
+})();
+</script>
+</body>
+</html>
