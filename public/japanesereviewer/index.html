@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Japanese Lessons 7–12 Reviewer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fbf7f4;--bg2:#f3ece6;--card:#ffffff;--ink:#22201f;--mute:#7a716b;--acc:#e5484d;--acc-soft:#fde8e8;--acc2:#5b5bd6;--acc2-soft:#ecebfd;--line:#ece4dd;--ok:#2f9e66;--bad:#e5484d;--shadow:0 1px 2px rgba(60,30,20,.04),0 8px 24px rgba(60,30,20,.06);--tip:#fff4d6;--tipink:#6b4e00}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#141316;--bg2:#1c1a1f;--card:#1f1d23;--ink:#efeae6;--mute:#9b948f;--acc:#ff6b6f;--acc-soft:#3a1f22;--acc2:#9b9bff;--acc2-soft:#26244a;--line:#2e2b33;--shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.35);--tip:#33290f;--tipink:#f2d98a}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Plus Jakarta Sans","Noto Sans JP",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+header{position:relative;overflow:hidden;padding:48px 20px 40px;text-align:center;background:radial-gradient(circle at 85% 20%,rgba(229,72,77,.18),transparent 45%),radial-gradient(circle at 10% 90%,rgba(91,91,214,.14),transparent 45%),var(--bg2);border-bottom:1px solid var(--line)}
+header::after{content:"日本語";position:absolute;right:-10px;bottom:-40px;font:700 140px/1 "Noto Sans JP";color:var(--acc);opacity:.06;pointer-events:none}
+header h1{margin:0;font-size:clamp(1.6rem,4vw,2.4rem);font-weight:800;letter-spacing:-.02em}
+header p{margin:10px auto 0;max-width:640px;color:var(--mute);font-size:.95rem}
+nav{position:sticky;top:0;z-index:5;display:flex;gap:6px;overflow-x:auto;padding:12px 16px;background:color-mix(in srgb,var(--bg) 85%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);scrollbar-width:none;justify-content:safe center}
+nav::-webkit-scrollbar{display:none}
+nav button{border:0;background:transparent;color:var(--mute);padding:8px 16px;border-radius:999px;cursor:pointer;white-space:nowrap;font:600 .88rem "Plus Jakarta Sans",sans-serif;transition:.2s}
+nav button:hover{background:var(--bg2);color:var(--ink)}
+nav button.on{background:var(--ink);color:var(--bg)}
+main{max-width:900px;margin:0 auto;padding:28px 16px 60px}
+section{display:none;animation:fade .35s ease}section.on{display:block}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:28px;margin-bottom:18px;box-shadow:var(--shadow)}
+@media (max-width:600px){.card{padding:18px;border-radius:16px}}
+h2{margin:0 0 14px;font-size:1.6rem;font-weight:800;letter-spacing:-.02em}
+h3{margin:32px 0 12px;font-size:.78rem;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--acc);display:flex;align-items:center;gap:10px}
+h3::after{content:"";flex:1;height:1px;background:var(--line)}
+p{margin:8px 0}
+.tw{overflow-x:auto;border:1px solid var(--line);border-radius:14px;margin:10px 0}
+table{width:100%;border-collapse:collapse;font-size:.92rem}
+th,td{padding:10px 14px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+tr:last-child td,tr:last-child th{border-bottom:0}
+th{background:var(--bg2);font-weight:700;font-size:.8rem;color:var(--mute);text-transform:uppercase;letter-spacing:.04em}
+tbody tr:hover td,tr:hover td{background:color-mix(in srgb,var(--acc2-soft) 50%,transparent)}
+.pat{background:var(--acc2-soft);color:var(--acc2);padding:14px 18px;border-radius:12px;margin:12px 0;font:600 .95rem/1.7 ui-monospace,"Cascadia Code",Consolas,monospace}
+.ex{margin:8px 0;padding:12px 16px;background:var(--bg);border-radius:12px;border-left:3px solid var(--acc)}
+.ex b{display:block;font-weight:600}.ex i{display:block;color:var(--mute);font-style:normal;font-size:.9rem;margin-top:2px}
+.tip{background:var(--tip);color:var(--tipink);padding:12px 16px;border-radius:12px;margin:12px 0;font-size:.93rem}
+.tip::before{content:"💡 "}
+.controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:16px}
+.controls label{display:flex;gap:6px;align-items:center;font-size:.9rem;color:var(--mute)}
+select,.btn{padding:10px 16px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:600 .9rem "Plus Jakarta Sans",sans-serif}
+.btn{cursor:pointer;transition:.15s}.btn:hover{transform:translateY(-1px);box-shadow:var(--shadow)}
+.btn.p{background:var(--acc);color:#fff;border-color:var(--acc)}
+.flash{min-height:260px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;cursor:pointer;font-size:clamp(1.4rem,4vw,2rem);font-weight:700;user-select:none;background:linear-gradient(135deg,var(--acc-soft),var(--acc2-soft));border:0;transition:transform .2s}
+.flash:hover{transform:scale(1.01)}
+.flash small{font-size:.8rem;font-weight:500;color:var(--mute);margin-top:16px;letter-spacing:.04em}
+.opt{display:block;width:100%;text-align:left;margin:8px 0;padding:14px 18px;border-radius:14px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;font:500 1rem "Plus Jakarta Sans","Noto Sans JP",sans-serif;transition:.15s}
+.opt:hover:not(:disabled){border-color:var(--acc2);background:var(--acc2-soft)}
+.opt.ok{background:var(--ok);border-color:var(--ok);color:#fff}.opt.bad{background:var(--bad);border-color:var(--bad);color:#fff}
+.score{font-size:2rem;font-weight:800;margin:0 0 10px}
+.mute{color:var(--mute);font-size:.88rem}
+</style></head><body>
+<header><h1>日本語 Reviewer · Lessons 7–12</h1><p>Ko-So-A-Do · Age, Time &amp; Calendar · Self-Introduction · Verbs · Transitive Verbs · Time Expressions</p></header>
+<nav id="nav"></nav>
+<main>
+
+<!-- L7 -->
+<section id="l7"><div class="card"><h2>Lesson 7 — Ko-So-A-Do (Demonstratives)</h2>
+<p>Ko-So-A-Do are sets of demonstratives used to point out things, people, places and directions. Which one you use depends on <b>distance</b>.</p>
+<div class="tw"><table><tr><th></th><th>Ko~ (near speaker)</th><th>So~ (near listener / a bit far)</th><th>A~ (far from both)</th><th>Do~ (question)</th></tr>
+<tr><td>Things</td><td>kore これ</td><td>sore それ</td><td>are あれ</td><td>dore どれ (which, of 3+)</td></tr>
+<tr><td>Specific thing / person + N</td><td>kono この</td><td>sono その</td><td>ano あの</td><td>dono どの N</td></tr>
+<tr><td>Places</td><td>koko ここ</td><td>soko そこ</td><td>asoko あそこ</td><td>doko どこ</td></tr>
+<tr><td>Directions (polite)</td><td>kochira こちら</td><td>sochira そちら</td><td>achira あちら</td><td>dochira どちら</td></tr></table></div>
+
+<h3>7.1 Things: kore / sore / are</h3>
+<div class="pat">Kore / Sore / Are wa [noun] desu.</div>
+<div class="ex"><b>Kore wa enpitsu desu.</b><i>This is a pencil.</i></div>
+<div class="ex"><b>Sore wa jisho desu.</b><i>That is a dictionary.</i></div>
+<div class="ex"><b>Are wa shashin desu.</b><i>That over there is a picture.</i></div>
+<p><b>nan</b> (what) and <b>ikura</b> (how much) replace the noun:</p>
+<div class="ex"><b>Kore wa nan desu ka.</b><i>What is this?</i></div>
+<div class="ex"><b>Are wa ikura desu ka.</b><i>How much is that over there?</i></div>
+<div class="ex"><b>Dore desu ka.</b><i>Which one? (among 3 or more)</i></div>
+
+<h3>7.2 Specific things / people: kono / sono / ano + noun</h3>
+<div class="pat">Kono / Sono / Ano + [noun] wa [adjective / owner no] desu.</div>
+<div class="ex"><b>Kono sumaho wa atarashii desu.</b><i>This smartphone is new.</i></div>
+<div class="ex"><b>Sono rajio wa furui desu.</b><i>That radio is old.</i></div>
+<div class="ex"><b>Ano kuruma wa watashi no desu.</b><i>That car over there is mine.</i></div>
+<div class="ex"><b>Ano terebi wa Nakamura san no desu.</b><i>That TV over there is Mr. Nakamura's.</i></div>
+<p><b>Dono N</b> (which N) is marked with <b>ga</b>, not wa:</p>
+<div class="ex"><b>Dono kuruma ga takai desu ka.</b><i>Which car is expensive?</i></div>
+<div class="tip">kore/sore/are stand <b>alone</b>. kono/sono/ano must be <b>followed by a noun</b>.</div>
+
+<h3>7.3 Places: koko / soko / asoko</h3>
+<div class="pat">Koko / Soko / Asoko wa [place] desu. &nbsp;→ naming the place<br>[Place] wa koko / soko / asoko desu. &nbsp;→ saying where it is</div>
+<div class="ex"><b>Koko wa shokudou desu.</b><i>This is a dining hall.</i></div>
+<div class="ex"><b>Toire wa koko desu.</b><i>The toilet is here.</i></div>
+<div class="ex"><b>Erebeetaa wa doko desu ka.</b><i>Where is the elevator?</i></div>
+<div class="ex"><b>Otousan wa doko desu ka.</b><i>Where is father? (doko works for things and people too)</i></div>
+<div class="ex"><b>Kaisha wa doko desu ka.</b><i>Where is your company? (= where do you work?)</i></div>
+
+<h3>7.4 Directions: kochira / sochira / achira</h3>
+<p>Mean "this way / that way / that way over there". They are the <b>polite</b> forms of koko/soko/asoko. <b>Dochira</b> = which way / polite "where", and also "which one" of <b>two</b>.</p>
+<div class="ex"><b>Kyoushitsu wa kochira desu.</b><i>The classroom is this way.</i></div>
+<div class="ex"><b>Resutoran wa dochira desu ka.</b><i>Which way is the restaurant?</i></div>
+<div class="ex"><b>Kochira wa Yamada san desu.</b><i>This is Mr. Yamada. (polite introduction)</i></div>
+<div class="ex"><b>Kochira koso douzo yoroshiku.</b><i>Pleased to meet you too.</i></div>
+<div class="tip">Dochira = which of <b>2</b>. Dore = which of <b>3 or more</b>.</div>
+<h3>Vocabulary</h3><div class="tw"><table id="v7"></table></div></div></section>
+
+<!-- L8 -->
+<section id="l8"><div class="card"><h2>Lesson 8 — Age, Time &amp; Calendar</h2>
+<h3>Part 1: Age (~sai 歳)</h3>
+<div class="pat">[Person] wa [number] sai desu. &nbsp;/&nbsp; Nansai desu ka. (polite: Oikutsu desu ka.)</div>
+<div class="tw"><table><tr><th>1</th><td>issai</td><th>6</th><td>rokusai</td></tr><tr><th>2</th><td>nisai</td><th>7</th><td>nanasai</td></tr><tr><th>3</th><td>sansai</td><th>8</th><td><b>hassai</b></td></tr><tr><th>4</th><td>yonsai</td><th>9</th><td>kyuusai</td></tr><tr><th>5</th><td>gosai</td><th>10</th><td><b>jussai</b></td></tr><tr><th>20</th><td colspan="3"><b>hatachi</b> (special)</td></tr></table></div>
+<div class="ex"><b>Watashi wa nijuu go sai desu.</b><i>I am 25 years old.</i></div>
+
+<h3>Part 2: Time</h3>
+<div class="pat">Ima nanji desu ka. → [number] ji [number] fun / pun desu.</div>
+<div class="tw"><table><tr><th>Hours (~ji)</th><td>ichiji, niji, sanji, <b>yoji</b>, goji, rokuji, <b>shichiji</b>, hachiji, <b>kuji</b>, juuji, juuichiji, juuniji</td></tr>
+<tr><th>Minutes (~fun/pun)</th><td>ippun, nifun, sanpun, yonpun, gofun, roppun, nanafun, happun, kyuufun, juppun; 15 juugofun; 30 sanjuppun = <b>han</b> (half)</td></tr>
+<tr><th>AM / PM</th><td><b>gozen</b> (a.m.) · <b>gogo</b> (p.m.) — placed before the time: gogo rokuji</td></tr></table></div>
+
+<h3>Part 3: Calendar</h3>
+<h3>Days of the week (~youbi)</h3><div class="tw"><table id="dow"></table></div>
+<h3>Months (~gatsu)</h3><div class="tw"><table id="months"></table></div>
+<div class="tip">Watch out: 4 = <b>Shi</b>gatsu, 7 = <b>Shichi</b>gatsu, 9 = <b>Ku</b>gatsu.</div>
+<h3>Days of the month (~ka / ~nichi)</h3><div class="tw"><table id="days"></table></div>
+<div class="tip">Irregulars: 1–10, 14 (juuyokka), 20 (hatsuka), 24 (nijuuyokka). The rest are number + nichi.</div>
+<h3>Years, durations</h3>
+<div class="ex"><b>nisen nijuugo nen</b><i>2025 (year)</i></div><div class="ex"><b>sen kyuuhyaku kyuujuu go nen</b><i>1995</i></div>
+<div class="ex"><b>2025nen Hachigatsu</b><i>August 2025</i></div>
+<div class="ex"><b>ichi nichi · nanoka (kan) · sanjuunichi (kan)</b><i>1 day · 7 days · 30 days (~kan = duration)</i></div>
+<div class="ex"><b>hakkagetsu · juurokkagetsu</b><i>8 months · 16 months (~kagetsu = number of months)</i></div>
+<div class="ex"><b>Kugatsu hatsuka · Juuichigatsu nijuuyokka</b><i>September 20 · November 24</i></div>
+<div class="pat">Order: [year] nen [month] gatsu [day] nichi [weekday] youbi</div></div></section>
+
+<!-- L9 -->
+<section id="l9"><div class="card"><h2>Lesson 9 — Self-Introduction (Jiko shoukai)</h2>
+<p class="mute">Note: the Lesson 9 PDF is image-only, so this section uses the standard self-introduction pattern. Check it against your slides.</p>
+<div class="tw"><table>
+<tr><th>Step</th><th>Japanese</th><th>Meaning</th></tr>
+<tr><td>Greeting</td><td>Hajimemashite.</td><td>How do you do? (first meeting)</td></tr>
+<tr><td>Name</td><td>Watashi wa [name] desu. / [Name] to moushimasu.</td><td>I am ~ / My name is ~ (humble)</td></tr>
+<tr><td>Country</td><td>[Country] kara kimashita. / [Country]-jin desu.</td><td>I came from ~ / I am (nationality)</td></tr>
+<tr><td>Age</td><td>[number] sai desu.</td><td>I am ~ years old.</td></tr>
+<tr><td>Job / school</td><td>[Job] desu. · [School] no gakusei desu.</td><td>I am a ~ / I am a student of ~</td></tr>
+<tr><td>Birthday</td><td>Tanjoubi wa [month] gatsu [day] desu.</td><td>My birthday is ~</td></tr>
+<tr><td>Hobby</td><td>Shumi wa [hobby] desu.</td><td>My hobby is ~</td></tr>
+<tr><td>Closing</td><td>Douzo yoroshiku onegaishimasu.</td><td>Pleased to meet you / please treat me well.</td></tr>
+<tr><td>Reply</td><td>Kochira koso douzo yoroshiku.</td><td>Likewise, pleased to meet you.</td></tr></table></div>
+<h3>Sample</h3>
+<div class="ex"><b>Hajimemashite. Watashi wa Maria desu. Firipin kara kimashita. Nijuu sai desu. Daigakusei desu. Shumi wa ryouri desu. Douzo yoroshiku onegaishimasu.</b><i>How do you do? I'm Maria. I came from the Philippines. I'm 20. I'm a university student. My hobby is cooking. Nice to meet you.</i></div>
+<h3>Useful questions</h3>
+<div class="ex"><b>Onamae wa nan desu ka.</b><i>What is your name?</i></div>
+<div class="ex"><b>Okuni wa dochira desu ka.</b><i>Which country are you from? (polite)</i></div>
+<div class="ex"><b>Oikutsu desu ka. / Nansai desu ka.</b><i>How old are you?</i></div>
+<div class="ex"><b>Oshigoto wa nan desu ka.</b><i>What is your job?</i></div></div></section>
+
+<!-- L10 -->
+<section id="l10"><div class="card"><h2>Lesson 10 — Introduction to Verbs</h2>
+<p>Polite (masu) form. <b>~masu</b> = present/future affirmative, <b>~masen</b> = negative, <b>~mashita</b> = past, <b>~masen deshita</b> = past negative.</p>
+<div class="pat">~masu → ~masen → ~mashita → ~masen deshita</div>
+<h3>Group 1 (u-verbs)</h3><div class="tw"><table id="g1"></table></div>
+<h3>Group 2 (ru-verbs)</h3><div class="tw"><table id="g2"></table></div>
+<h3>Group 3 (irregular: suru / kuru)</h3><div class="tw"><table id="g3"></table></div>
+<div class="tip">Many nouns + <b>shimasu</b> become verbs: benkyou shimasu (study), kaimono shimasu (shop), sanpo shimasu (take a walk), shoukai shimasu (introduce).</div></div></section>
+
+<!-- L11 -->
+<section id="l11"><div class="card"><h2>Lesson 11 — Transitive Verbs (particle o を)</h2>
+<p>A transitive verb acts on an object. The object is marked with <b>o</b>.</p>
+<div class="pat">[Subject] wa [object] o [verb]masu.<br>[Subject] wa nani o [verb]masu ka. → asking "what"</div>
+<div class="tw"><table id="tv"></table></div>
+<h3>Sentences</h3>
+<div class="ex"><b>Akira san wa wain o nomimasu.</b><i>Mr. Akira drinks wine.</i></div>
+<div class="ex"><b>Akira san wa nani o nomimasu ka.</b><i>Mr. Akira, what will you drink?</i></div>
+<div class="ex"><b>Aiko chan wa sushi o tabemasu.</b><i>Aiko will eat sushi.</i></div>
+<div class="ex"><b>Kenzou kun wa omiyage o kaimashita.</b><i>Kenzou bought souvenirs.</i></div>
+<div class="ex"><b>Kenzou kun wa nani o kaimashita ka.</b><i>Kenzou, what did you buy?</i></div>
+<div class="ex"><b>Watashi wa miruku o nomimasu.</b><i>I drink milk.</i></div>
+<div class="ex"><b>Watashi wa pan o tabemashita.</b><i>I ate bread.</i></div>
+<div class="ex"><b>Kare wa tegami o kakimasu.</b><i>He writes a letter.</i></div>
+<div class="ex"><b>Kanojo wa zasshi o yomimasu.</b><i>She reads a magazine.</i></div>
+<div class="ex"><b>Watashi wa Nihongo o benkyou shimashita.</b><i>I studied Japanese.</i></div>
+<div class="ex"><b>Kenji kun wa kuruma o unten shimasu.</b><i>Kenji drives a car.</i></div>
+<div class="ex"><b>Nakamura san wa wain o nomimashita.</b><i>Mr. Nakamura drank wine.</i></div>
+<div class="ex"><b>Erika san wa nani o kaimashita ka.</b><i>What did Erika buy?</i></div>
+<div class="ex"><b>Maria chan wa daietto o shimasu.</b><i>Maria will go on a diet.</i></div>
+<div class="ex"><b>Watanabe sensei wa kaigi o shimashita.</b><i>Prof. Watanabe held a meeting.</i></div>
+<div class="tip">Name suffixes: <b>san</b> (general), <b>chan</b> (girls/kids, close), <b>kun</b> (boys/juniors), <b>sensei</b> (teacher). Never use them for yourself.</div></div></section>
+
+<!-- L12 -->
+<section id="l12"><div class="card"><h2>Lesson 12 — Time Expressions</h2>
+<div class="pat">[Subject] wa [relative time] [specific time] <b>ni</b> [object] o [verb].</div>
+<div class="tip"><b>ni</b> is used with <b>specific</b> times (clock time, dates, days of the week). It is <b>NOT</b> used with relative words like kinou, ashita, mainichi, kesa.</div>
+<h3>Relative time words (no ni)</h3><div class="tw"><table id="rel"></table></div>
+<h3>Sentences</h3>
+<div class="ex"><b>Watashi wa shichiji han ni asagohan o tabemasu.</b><i>I eat breakfast at 7:30.</i></div>
+<div class="ex"><b>Eri chan wa ashita gogo rokuji ni eiga o mimasu.</b><i>Eri will watch a movie tomorrow at 6 p.m.</i></div>
+<div class="ex"><b>Watashi wa rokugatsu youka ni paatii o shimasu.</b><i>I will hold a party on June 8.</i></div>
+<div class="ex"><b>Tanaka san wa kinou hachiji yonjuugo fun ni kaerimashita.</b><i>Mr. Tanaka went home yesterday at 8:45.</i></div>
+<div class="ex"><b>Suzuki san wa shigatsu juugonichi ni kaigi o shimashita.</b><i>Mr. Suzuki held a meeting on April 15.</i></div>
+<div class="ex"><b>Watashi wa gogo ichiji ni hirugohan o tabemasu.</b><i>I eat lunch at 1 p.m.</i></div>
+<div class="ex"><b>Watashi wa maiban ongaku o kikimasu.</b><i>I listen to music every night.</i></div>
+<div class="ex"><b>Watashi wa maiasa shinbun o yomimasu.</b><i>I read the newspaper every morning.</i></div>
+<div class="ex"><b>Kare wa ashita gozen kujihan ni repooto o kakimasu.</b><i>He will write a report tomorrow at 9:30 a.m.</i></div>
+<div class="ex"><b>Kanojo wa mainichi gogo yoji ni Nihongo o benkyou shimasu.</b><i>She studies Japanese every day at 4 p.m.</i></div>
+<div class="ex"><b>Ron san wa maishuu utaimasu.</b><i>Ron sings every week.</i></div>
+<div class="ex"><b>Jana san wa kinou kaimono shimashita.</b><i>Jana went shopping yesterday.</i></div>
+<div class="ex"><b>Niiru kun wa sengetsu sakkaa o shimashita.</b><i>Neil played soccer last month.</i></div>
+<div class="ex"><b>Hose san wa ototoi surippa o kaimashita.</b><i>Jose bought slippers the day before yesterday.</i></div>
+<div class="ex"><b>Robina san wa kesa shichiji juugo fun ni okimashita.</b><i>Robina woke up at 7:15 this morning.</i></div>
+<h3>Meals</h3><p>asagohan (breakfast) · hirugohan (lunch) · bangohan (dinner)</p></div></section>
+
+<!-- Flashcards -->
+<section id="fc"><div class="card"><h2>Flashcards</h2>
+<div class="controls"><select id="fcSet"></select><label><input type="checkbox" id="fcRev"> English first</label><button class="btn" id="fcShuf">Shuffle</button></div>
+<div class="card flash" id="fcCard"></div>
+<div class="controls" style="justify-content:space-between"><button class="btn" id="fcPrev">← Prev</button><span id="fcPos" class="mute"></span><button class="btn p" id="fcNext">Next →</button></div>
+<p class="mute">Click the card to flip it. Arrow keys work too.</p></div></section>
+
+<!-- Quiz -->
+<section id="qz"><div class="card"><h2>Quiz</h2>
+<div class="controls"><select id="qzSet"></select><select id="qzN"><option>10</option><option selected>20</option><option>40</option><option value="999">All</option></select><button class="btn p" id="qzGo">Start quiz</button></div>
+<div id="qzBox"><p class="mute">Choose a lesson and press Start. Questions are multiple choice and come from every lesson's vocabulary, grammar and sentences.</p></div></div></section>
+</main>
+<script>
+const V={
+l7:[["hon","book"],["jisho","dictionary"],["nooto","notebook"],["enpitsu","pencil"],["shaapupenshiru","mechanical pencil"],["boorupen","ballpen"],["kaban","bag; briefcase"],["kaado","card"],["meishi","business card"],["zairyuu kaado","residence card"],["terehon kaado","telephone card"],["menkyoshou","driver's license"],["shashin","picture"],["shinbun","newspaper"],["zasshi","magazine"],["techou","pocket notebook"],["tsukue","desk"],["teeburu","table"],["isu","chair"],["konpyuutaa","computer"],["tokei","clock, watch"],["kagi","key"],["kasa","umbrella"],["terebi","television"],["rajio","radio"],["kamera","camera"],["pasokon","laptop; personal computer"],["denwa","telephone"],["keitai denwa","cellphone"],["sumaho","smartphone"],["kuruma","car"],["ookii","big"],["chiisai","small"],["atarashii","new"],["furui","old (things)"],["takai","expensive"],["yasui","cheap"],["shiroi","white"],["kuroi","black"],["kiiroi","yellow"],["aoi","blue"],["akai","red"],["gakkou","school"],["daigaku","university"],["toshokan","library"],["kyoushitsu","classroom"],["kaisha","company"],["jimusho","office"],["kaigishitsu","conference room"],["hoteru","hotel"],["uketsuke","reception desk"],["robii","lobby"],["shokudou","cafeteria; dining hall"],["heya","room"],["genkan","front door; entrance"],["erebeetaa","elevator"],["esukareetaa","escalator"],["uchi","home"],["ie","house"],["kaidan","stairs"],["toire","toilet"],["otearai","rest room"],["daidokoro","kitchen"],["kissaten","coffee shop"],["ginkou","bank"],["byouin","hospital"],["kore","this (thing near speaker)"],["sore","that (thing near listener)"],["are","that over there (thing)"],["dore","which one (of 3+)"],["kono + N","this N"],["sono + N","that N"],["ano + N","that N over there"],["dono + N","which N"],["koko","here (this place)"],["soko","there (that place)"],["asoko","over there"],["doko","where"],["kochira","this way (polite)"],["sochira","that way (polite)"],["achira","that way over there (polite)"],["dochira","which way / which of two (polite)"],["nan","what"],["ikura","how much"]],
+l8:[["Nichiyoubi","Sunday"],["Getsuyoubi","Monday"],["Kayoubi","Tuesday"],["Suiyoubi","Wednesday"],["Mokuyoubi","Thursday"],["Kinyoubi","Friday"],["Doyoubi","Saturday"],["Ichigatsu","January"],["Nigatsu","February"],["Sangatsu","March"],["Shigatsu","April"],["Gogatsu","May"],["Rokugatsu","June"],["Shichigatsu","July"],["Hachigatsu","August"],["Kugatsu","September"],["Juugatsu","October"],["Juuichigatsu","November"],["Juunigatsu","December"],["tsuitachi","1st (day of month)"],["futsuka","2nd"],["mikka","3rd"],["yokka","4th"],["itsuka","5th"],["muika","6th"],["nanoka","7th"],["youka","8th"],["kokonoka","9th"],["tooka","10th"],["juuyokka","14th"],["hatsuka","20th"],["nijuuyokka","24th"],["juushichi nichi","17th"],["juuku nichi","19th"],["sanjuuichi nichi","31st"],["hatachi","20 years old"],["hassai","8 years old"],["jussai","10 years old"],["nansai / oikutsu","how old"],["yoji","4 o'clock"],["shichiji","7 o'clock"],["kuji","9 o'clock"],["han","half past (:30)"],["gozen","a.m."],["gogo","p.m."],["nanji","what time"],["ippun","1 minute"],["juppun","10 minutes"],["nanoka kan","7 days (duration)"],["hakkagetsu","8 months"],["juurokkagetsu","16 months"],["nen","year"],["sen kyuuhyaku kyuujuu go nen","1995"],["nisen juuhachi nen","2018"]],
+l9:[["Hajimemashite","How do you do?"],["Watashi wa ~ desu","I am ~"],["~ to moushimasu","My name is ~ (humble)"],["~ kara kimashita","I came from ~"],["~ jin","nationality (person from ~)"],["Douzo yoroshiku onegaishimasu","Pleased to meet you (please treat me well)"],["Kochira koso","Likewise / the pleasure is mine"],["Onamae wa nan desu ka","What is your name?"],["Okuni wa dochira desu ka","Where are you from? (polite)"],["Oshigoto wa nan desu ka","What is your job?"],["shumi","hobby"],["tanjoubi","birthday"],["gakusei","student"],["daigakusei","university student"],["kaishain","company employee"],["sensei","teacher"],["Firipin","Philippines"],["Nihon","Japan"]],
+l10:[["hatarakimasu","work"],["nomimasu","drink"],["hanashimasu","speak"],["machimasu","wait"],["wakarimasu","understand"],["torimasu","take"],["kaerimasu","go home / return"],["hairimasu","enter"],["mimasu","see / watch"],["okimasu","wake up"],["hajimemasu","begin"],["misemasu","show"],["tabemasu","eat"],["shimasu","do"],["benkyou shimasu","study"],["kaimono shimasu","shop"],["sanpo shimasu","take a walk"],["shoukai shimasu","introduce"],["~masen","negative (don't)"],["~mashita","past (did)"],["~masen deshita","past negative (didn't)"],["ikimasu","go"],["kimasu","come"],["nemasu","sleep"]],
+l11:[["hon o yomimasu","read a book"],["shinbun o kaimasu","buy a newspaper"],["repooto o kakimasu","write a report"],["kuruma o unten shimasu","drive a car"],["ongaku o kikimasu","listen to music"],["Nihongo o benkyou shimasu","study Japanese"],["pen o karimasu","borrow a pen"],["shawaa o abimasu","take a shower"],["denwa o kakemasu","make a phone call"],["omiyage o motte kimasu","bring a souvenir"],["chokoreeto o agemasu","give chocolates"],["surippa o hakimasu","wear slippers"],["tegami","letter"],["zasshi","magazine"],["miruku","milk"],["pan","bread"],["wain","wine"],["kaigi o shimasu","hold a meeting"],["daietto o shimasu","go on a diet"],["nani o","what (object)"],["o (を)","object marker particle"]],
+l12:[["kyou","today"],["kinou","yesterday"],["ototoi","day before yesterday"],["ashita","tomorrow"],["asatte","day after tomorrow"],["kesa","this morning"],["konban","tonight"],["maiasa","every morning"],["maiban","every night"],["mainichi","every day"],["maishuu","every week"],["maitsuki","every month"],["senshuu","last week"],["konshuu","this week"],["raishuu","next week"],["sengetsu","last month"],["kongetsu","this month"],["raigetsu","next month"],["kyonen","last year"],["kotoshi","this year"],["rainen","next year"],["ni (に)","time particle (specific times)"],["asagohan","breakfast"],["hirugohan","lunch"],["bangohan","dinner"],["eiga","movie"],["paatii","party"],["utaimasu","sing"],["sakkaa","soccer"]]};
+const S={
+l7:[["This is a pencil.","Kore wa enpitsu desu."],["What is this?","Kore wa nan desu ka."],["How much is that over there?","Are wa ikura desu ka."],["Which one? (3+)","Dore desu ka."],["This smartphone is new.","Kono sumaho wa atarashii desu."],["That car over there is mine.","Ano kuruma wa watashi no desu."],["Which car is expensive?","Dono kuruma ga takai desu ka."],["The toilet is here.","Toire wa koko desu."],["Where is the elevator?","Erebeetaa wa doko desu ka."],["This is Mr. Yamada. (polite)","Kochira wa Yamada san desu."],["Which way is the restaurant?","Resutoran wa dochira desu ka."],["Is this a pocket notebook?","Kore wa techou desu ka."],["What is that place over there?","Asoko wa nan desu ka."]],
+l8:[["I am 25 years old.","Watashi wa nijuugo sai desu."],["What time is it now?","Ima nanji desu ka."],["August 2025","2025nen Hachigatsu"],["September 20","Kugatsu hatsuka"],["November 24","Juuichigatsu nijuuyokka"]],
+l9:[["How do you do? I am Maria.","Hajimemashite. Watashi wa Maria desu."],["I came from the Philippines.","Firipin kara kimashita."],["My hobby is cooking.","Shumi wa ryouri desu."]],
+l10:[["I don't drink.","Nomimasen."],["I ate.","Tabemashita."],["I didn't understand.","Wakarimasen deshita."]],
+l11:[["Mr. Akira drinks wine.","Akira san wa wain o nomimasu."],["Aiko, what will you eat?","Aiko chan wa nani o tabemasu ka."],["Kenzou bought souvenirs.","Kenzou kun wa omiyage o kaimashita."],["He writes a letter.","Kare wa tegami o kakimasu."],["She reads a magazine.","Kanojo wa zasshi o yomimasu."],["I studied Japanese.","Watashi wa Nihongo o benkyou shimashita."],["Kenji drives a car.","Kenji kun wa kuruma o unten shimasu."],["Prof. Watanabe held a meeting.","Watanabe sensei wa kaigi o shimashita."]],
+l12:[["I eat breakfast at 7:30.","Watashi wa shichiji han ni asagohan o tabemasu."],["Eri will watch a movie tomorrow at 6 p.m.","Eri chan wa ashita gogo rokuji ni eiga o mimasu."],["I will hold a party on June 8.","Watashi wa rokugatsu youka ni paatii o shimasu."],["Mr. Tanaka went home yesterday at 8:45.","Tanaka san wa kinou hachiji yonjuugo fun ni kaerimashita."],["I listen to music every night.","Watashi wa maiban ongaku o kikimasu."],["Ron sings every week.","Ron san wa maishuu utaimasu."],["Robina woke up at 7:15 this morning.","Robina san wa kesa shichiji juugo fun ni okimashita."],["Jose bought slippers the day before yesterday.","Hose san wa ototoi surippa o kaimashita."]]};
+const G=[ // grammar MCQ: [lesson, q, correct, wrong...]
+["l7","Used for things near the LISTENER:","sore","kore","are","dore"],
+["l7","Must be followed by a noun:","kono","kore","koko","kochira"],
+["l7","'Which one' among THREE or more things:","dore","dochira","doko","dono"],
+["l7","'Which one' between TWO things:","dochira","dore","dono","doko"],
+["l7","Polite word used to introduce a person:","kochira","kore","koko","kono"],
+["l7","Particle used after 'dono N':","ga","wa","o","ni"],
+["l7","Asking the price uses:","ikura","nan","doko","dore"],
+["l7","Ko~ words point to things near…","the speaker","the listener","neither","nobody (questions)"],
+["l7","Response to 'Douzo yoroshiku onegaishimasu':","Kochira koso douzo yoroshiku.","Sochira desu.","Dore desu ka.","Koko desu."],
+["l8","20 years old:","hatachi","nijuusai","nisai","hatsuka"],
+["l8","The 20th day of the month:","hatsuka","nijuu nichi","hatachi","tooka"],
+["l8","April:","Shigatsu","Yongatsu","Yogatsu","Shichigatsu"],
+["l8","September:","Kugatsu","Kyuugatsu","Kokonoka","Kuji"],
+["l8","4 o'clock:","yoji","shiji","yonji","yokka"],
+["l8","The 1st day of the month:","tsuitachi","ichi nichi","ichigatsu","futsuka"],
+["l8","'han' means:","half past (:30)","p.m.","a.m.","quarter"],
+["l8","p.m.:","gogo","gozen","ban","asa"],
+["l8","The 14th:","juuyokka","juuyon nichi","juushi nichi","yokka"],
+["l8","Thursday:","Mokuyoubi","Kinyoubi","Suiyoubi","Doyoubi"],
+["l9","First words when meeting someone:","Hajimemashite","Sayounara","Oyasumi nasai","Itadakimasu"],
+["l9","'I came from ~':","~ kara kimashita","~ ni ikimasu","~ o tabemasu","~ desu ka"],
+["l9","Closing line of a self-introduction:","Douzo yoroshiku onegaishimasu","Kore wa nan desu ka","Ikura desu ka","Sumimasen"],
+["l10","Negative of 'tabemasu':","tabemasen","tabemashita","tabemasen deshita","tabemasu ka"],
+["l10","Past of 'nomimasu':","nomimashita","nomimasen","nomimasu","nomimasen deshita"],
+["l10","Past negative ending:","~masen deshita","~mashita","~masen","~masu ka"],
+["l10","Group 3 (irregular) verb:","shimasu","tabemasu","nomimasu","mimasu"],
+["l11","Particle that marks the direct object:","o","wa","ni","ga"],
+["l11","Asking WHAT someone will drink:","Nani o nomimasu ka.","Nan desu ka.","Doko desu ka.","Dore o nomimasu."],
+["l11","Suffix commonly used for young boys:","kun","chan","sama","sensei"],
+["l11","'take a shower':","shawaa o abimasu","shawaa o torimasu","shawaa o shimasu","shawaa o kakimasu"],
+["l11","'wear slippers':","surippa o hakimasu","surippa o kimasu","surippa o kaburimasu","surippa o kakemasu"],
+["l11","'make a phone call':","denwa o kakemasu","denwa o kakimasu","denwa o hanashimasu","denwa o abimasu"],
+["l12","Particle for specific times like '7:30':","ni","o","wa","de"],
+["l12","Which does NOT take 'ni'?","kinou","shichiji","rokugatsu youka","getsuyoubi"],
+["l12","'every morning':","maiasa","maiban","mainichi","kesa"],
+["l12","'the day before yesterday':","ototoi","kinou","asatte","sengetsu"],
+["l12","'last month':","sengetsu","senshuu","raigetsu","kyonen"],
+["l12","Correct sentence:","Ashita gogo rokuji ni eiga o mimasu.","Ashita ni gogo rokuji eiga o mimasu.","Ashita gogo rokuji o eiga ni mimasu.","Ashita gogo rokuji eiga wa ni mimasu."]];
+const L={l7:"L7 Ko-So-A-Do",l8:"L8 Age/Time/Calendar",l9:"L9 Self-Intro",l10:"L10 Verbs",l11:"L11 Transitive",l12:"L12 Time Expr."};
+const $=id=>document.getElementById(id),esc=s=>s.replace(/[&<>]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"}[c]));
+const tabs=[...Object.entries(L),["fc","🃏 Flashcards"],["qz","✅ Quiz"]];
+$("nav").innerHTML=tabs.map(([k,n])=>`<button data-k="${k}">${n}</button>`).join("");
+function show(k){document.querySelectorAll("section").forEach(s=>s.classList.toggle("on",s.id==k));document.querySelectorAll("nav button").forEach(b=>b.classList.toggle("on",b.dataset.k==k));try{localStorage.setItem("jrTab",k)}catch(e){}scrollTo(0,0)}
+$("nav").onclick=e=>{if(e.target.dataset.k)show(e.target.dataset.k)};
+let start="l7";try{start=localStorage.getItem("jrTab")||"l7"}catch(e){}show(start);
+const tbl=(id,rows,h)=>$(id).innerHTML=(h?`<tr>${h.map(x=>`<th>${x}</th>`).join("")}</tr>`:"")+rows.map(r=>`<tr>${r.map(c=>`<td>${c}</td>`).join("")}</tr>`).join("");
+tbl("v7",V.l7.slice(0,66),["Romaji","Meaning"]);
+tbl("dow",V.l8.slice(0,7).map(r=>[r[1],r[0]]),["English","Japanese"]);
+tbl("months",V.l8.slice(7,19).map((r,i)=>[i+1,r[0],r[1]]),["#","Japanese","English"]);
+const D=["tsuitachi","futsuka","mikka","yokka","itsuka","muika","nanoka","youka","kokonoka","tooka","juuichi nichi","juuni nichi","juusan nichi","<b>juuyokka</b>","juugo nichi","juuroku nichi","juushichi nichi","juuhachi nichi","juuku nichi","<b>hatsuka</b>","nijuuichi nichi","nijuuni nichi","nijuusan nichi","<b>nijuuyokka</b>","nijuugo nichi","nijuuroku nichi","nijuushichi nichi","nijuuhachi nichi","nijuuku nichi","sanjuu nichi","sanjuuichi nichi"];
+const dr=[];for(let i=0;i<11;i++)dr.push([i+1,D[i],i+12<=31?i+12:"",D[i+11]||"",i+23<=31?i+23:"",D[i+22]||""]);tbl("days",dr,["Day","Reading","Day","Reading","Day","Reading"]);
+const vb=[["hatarakimasu","work"],["nomimasu","drink"],["hanashimasu","speak"],["machimasu","wait"],["wakarimasu","understand"],["torimasu","take"],["kaerimasu","go home"],["hairimasu","enter"]];
+const conj=(r)=>{const b=r[0].replace(/masu$/,"");return[r[0],b+"masen",b+"mashita",b+"masen deshita",r[1]]};
+const H=["~masu","~masen","~mashita","~masen deshita","Meaning"];
+tbl("g1",vb.map(conj),H);tbl("g2",[["mimasu","see / watch"],["okimasu","wake up"],["hajimemasu","begin"],["misemasu","show"],["tabemasu","eat"]].map(conj),H);
+tbl("g3",[["shimasu","do"],["kimasu","come"],["benkyou shimasu","study"],["kaimono shimasu","shop"],["sanpo shimasu","take a walk"],["shoukai shimasu","introduce"]].map(conj),H);
+tbl("tv",V.l11.slice(0,12).map(r=>[r[1],r[0]]),["English","Japanese"]);
+tbl("rel",[["kinou / ototoi","yesterday / day before"],["kyou / kesa / konban","today / this morning / tonight"],["ashita / asatte","tomorrow / day after"],["senshuu · konshuu · raishuu","last · this · next week"],["sengetsu · kongetsu · raigetsu","last · this · next month"],["kyonen · kotoshi · rainen","last · this · next year"],["mainichi · maiasa · maiban · maishuu · maitsuki","every day · morning · night · week · month"]],["Japanese","Meaning"]);
+// sets
+const opts='<option value="all">All lessons</option>'+Object.entries(L).map(([k,n])=>`<option value="${k}">${n}</option>`).join("");
+$("fcSet").innerHTML=opts;$("qzSet").innerHTML=opts;
+const keys=s=>s=="all"?Object.keys(L):[s];
+const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+let deck=[],pos=0,flip=false;
+function loadDeck(){deck=keys($("fcSet").value).flatMap(k=>[...V[k].map(r=>[r[0],r[1],k]),...S[k].map(r=>[r[1],r[0],k])]);pos=0;flip=false;drawFc()}
+function drawFc(){const c=deck[pos],rev=$("fcRev").checked,f=rev?c[1]:c[0],b=rev?c[0]:c[1];$("fcCard").innerHTML=`<div>${esc(f)}</div>`+(flip?`<div style="margin-top:14px;padding-top:14px;border-top:2px dashed var(--line);color:var(--acc);font-size:.8em">${esc(b)}</div>`:"")+`<small>${flip?(rev?"Japanese":"English meaning"):"tap to reveal "+(rev?"Japanese":"meaning")} · ${L[c[2]]}</small>`;$("fcPos").textContent=`${pos+1} / ${deck.length}`}
+$("fcCard").onclick=()=>{flip=!flip;drawFc()};$("fcNext").onclick=()=>{pos=(pos+1)%deck.length;flip=false;drawFc()};$("fcPrev").onclick=()=>{pos=(pos-1+deck.length)%deck.length;flip=false;drawFc()};
+$("fcShuf").onclick=()=>{deck=shuf(deck);pos=0;flip=false;drawFc()};$("fcSet").onchange=loadDeck;$("fcRev").onchange=drawFc;
+addEventListener("keydown",e=>{if(!$("fc").classList.contains("on"))return;if(e.key=="ArrowRight")$("fcNext").click();if(e.key=="ArrowLeft")$("fcPrev").click();if(e.key==" "){e.preventDefault();$("fcCard").click()}});
+loadDeck();
+// quiz
+function buildQ(set){const ks=keys(set),q=[];
+ks.forEach(k=>{const pool=V[k];pool.forEach((r,i)=>{const wr=shuf(pool.filter((_,j)=>j!=i)).slice(0,3);
+ if(Math.random()<.5)q.push({l:k,q:`What does <b>${esc(r[0])}</b> mean?`,a:r[1],o:wr.map(x=>x[1])});else q.push({l:k,q:`Japanese for <b>${esc(r[1])}</b>?`,a:r[0],o:wr.map(x=>x[0])})});
+ S[k].forEach((r,i)=>{const all=ks.flatMap(x=>S[x]).filter(x=>x!==r);q.push({l:k,q:`Translate: <b>${esc(r[0])}</b>`,a:r[1],o:shuf(all).slice(0,3).map(x=>x[1])})})});
+G.filter(g=>ks.includes(g[0])).forEach(g=>{for(let n=0;n<2;n++)q.push({l:g[0],q:g[1],a:g[2],o:g.slice(3)})});return shuf(q)}
+let Q=[],qi=0,sc=0,wrong=[];
+$("qzGo").onclick=()=>{Q=buildQ($("qzSet").value).slice(0,+$("qzN").value);qi=0;sc=0;wrong=[];drawQ()};
+function drawQ(){if(qi>=Q.length){$("qzBox").innerHTML=`<p class="score">Score: ${sc} / ${Q.length} (${Math.round(sc/Q.length*100)}%)</p>`+(wrong.length?`<h3>Review these</h3>`+wrong.map(w=>`<div class="ex"><b>${w.q}</b><i>Answer: ${esc(w.a)}</i></div>`).join(""):"<p>Perfect! 🎉</p>")+`<button class="btn p" onclick="document.getElementById('qzGo').click()">Try again</button>`;return}
+const c=Q[qi],ch=shuf([c.a,...c.o]);$("qzBox").innerHTML=`<p class="mute">Question ${qi+1} of ${Q.length} · ${L[c.l]} · Score ${sc}</p><p style="font-size:1.1rem">${c.q}</p>`+ch.map(x=>`<button class="opt">${esc(x)}</button>`).join("");
+$("qzBox").querySelectorAll(".opt").forEach(b=>b.onclick=()=>{const ok=b.textContent==c.a;if(ok)sc++;else wrong.push(c);$("qzBox").querySelectorAll(".opt").forEach(x=>{x.disabled=true;if(x.textContent==c.a)x.classList.add("ok")});if(!ok)b.classList.add("bad");setTimeout(()=>{qi++;drawQ()},ok?600:1500)})}
+</script></body></html>
